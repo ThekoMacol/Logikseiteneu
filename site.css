@@ -120,6 +120,9 @@ a { color: inherit; }
   box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.85);
 }
 .nav-dd[data-open="true"] .nav-dd__menu { display: block; }
+/* transparent bridge over the 8px gap so hover doesn't drop while moving
+   from the button to the menu (which would close it before a click) */
+.nav-dd__menu::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
 .nav-dd__item { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; text-decoration: none; }
 .nav-dd__item:hover { background: var(--surface-2); }
 .nav-dd__ico { width: 34px; height: 34px; border-radius: 9px; background: var(--violet-soft); display: flex; align-items: center; justify-content: center; flex: none; }
