@@ -112,7 +112,7 @@ export async function onRequestPost(context) {
           <!-- Header -->
           <tr>
             <td colspan="2" style="padding:24px 16px;background:linear-gradient(135deg,#1a1a1a,#111);border-bottom:1px solid #2a2a2a;text-align:center;">
-              <p style="margin:0 0 4px;font-size:11px;color:#e8642a;font-weight:700;text-transform:uppercase;letter-spacing:.1em;">log1k.de</p>
+              <p style="margin:0 0 4px;font-size:11px;color:#9b8ce0;font-weight:700;text-transform:uppercase;letter-spacing:.1em;">log1k.de</p>
               <h1 style="margin:0;font-size:20px;font-weight:700;color:#f0f0f0;">Neue Anfrage – log1k.de</h1>
             </td>
           </tr>
@@ -124,7 +124,7 @@ export async function onRequestPost(context) {
           </tr>
           <tr>
             <td style="padding:10px 16px;background:#1a1a1a;font-size:12px;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.05em;width:120px;vertical-align:top;white-space:nowrap;">E-Mail</td>
-            <td style="padding:10px 16px;background:#111;font-size:15px;border-left:1px solid #2a2a2a;"><a href="mailto:${escapeHtml(email.trim())}" style="color:#e8642a;text-decoration:none;">${escapeHtml(email.trim())}</a></td>
+            <td style="padding:10px 16px;background:#111;font-size:15px;border-left:1px solid #2a2a2a;"><a href="mailto:${escapeHtml(email.trim())}" style="color:#9b8ce0;text-decoration:none;">${escapeHtml(email.trim())}</a></td>
           </tr>
           ${optionalRows}
           <tr>
