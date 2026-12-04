@@ -124,8 +124,8 @@ a { color: inherit; }
 .nav-dd__item:hover { background: var(--surface-2); }
 .nav-dd__ico { width: 34px; height: 34px; border-radius: 9px; background: var(--violet-soft); display: flex; align-items: center; justify-content: center; flex: none; }
 .nav-dd__ico svg { width: 17px; height: 17px; color: var(--violet); }
-.nav-dd__t { color: var(--ink); font-weight: 600; font-size: 0.92rem; }
-.nav-dd__d { color: var(--ink-3); font-size: 0.8rem; margin-top: 2px; line-height: 1.4; }
+.nav-dd__t { display: block; color: var(--ink); font-weight: 600; font-size: 0.92rem; }
+.nav-dd__d { display: block; color: var(--ink-3); font-size: 0.8rem; margin-top: 2px; line-height: 1.4; }
 
 .nav-right { display: flex; align-items: center; gap: 14px; }
 .nav-login { display: none; font-size: 0.88rem; font-weight: 500; color: var(--ink-2); text-decoration: none; }
