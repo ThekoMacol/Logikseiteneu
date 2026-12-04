@@ -44,7 +44,7 @@
       </nav>
       <div class="nav-right">
         <a class="nav-login" href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
-        <a class="btn btn--primary btn--sm" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>OpenDialogue laden</a>
+        <a class="btn btn--primary btn--sm" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span class="lbl-full">OpenDialogue laden</span><span class="lbl-short">Laden</span></a>
         <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobmenu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -70,7 +70,7 @@
       <div class="wrap" style="max-width:820px;">
         <p class="eyebrow"><span class="dot"></span> Kontakt</p>
         <h1 class="display">Lass uns reden.</h1>
-        <p class="lead" style="margin-top:20px;max-width:56ch;">Sag uns, worum es geht – wir melden uns innerhalb von 24 Stunden. Kein Verkaufsdruck, keine Bewerbungsprozesse für eine einfache Anfrage.</p>
+        <p class="lead" style="margin-top:20px;max-width:56ch;">Sag uns, worum es geht. Wir melden uns innerhalb von 24 Stunden.</p>
       </div>
     </section>
 
@@ -112,10 +112,10 @@
               <div class="field">
                 <label for="cf-interest">Worum geht's?</label>
                 <select class="select" id="cf-interest" name="interest">
-                  <option value="Allgemeine Anfrage">Allgemeine Anfrage</option>
-                  <option value="OpenDialogue">OpenDialogue einrichten</option>
-                  <option value="MIDAS-Demo">MIDAS kennenlernen / Demo</option>
-                  <option value="Individuelles Projekt">Individuelles Projekt</option>
+                  <option value="Allgemeine Anfrage" data-key="general">Allgemeine Anfrage</option>
+                  <option value="OpenDialogue" data-key="opendialogue">OpenDialogue</option>
+                  <option value="MIDAS kennenlernen / Demo" data-key="midas">MIDAS kennenlernen / Demo</option>
+                  <option value="Individuelle Unternehmenslösung" data-key="solutions">Individuelle Unternehmenslösung</option>
                 </select>
               </div>
               <div class="grid-2" style="gap:16px;">

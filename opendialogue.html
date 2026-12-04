@@ -55,7 +55,7 @@
       </nav>
       <div class="nav-right">
         <a class="nav-login" href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
-        <a class="btn btn--primary btn--sm" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>OpenDialogue laden</a>
+        <a class="btn btn--primary btn--sm" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg><span class="lbl-full">OpenDialogue laden</span><span class="lbl-short">Laden</span></a>
         <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobmenu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -72,7 +72,7 @@
     <a href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
     <div class="mobmenu__cta">
       <a class="btn btn--primary btn--block" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe">OpenDialogue kostenlos laden</a>
-      <a class="btn btn--ghost btn--block" href="/kontakt">Kontakt aufnehmen</a>
+      <a class="btn btn--ghost btn--block" href="/kontakt?interest=opendialogue">Kontakt aufnehmen</a>
     </div>
   </div>
 
@@ -105,7 +105,7 @@
       <div class="wrap" style="max-width:780px;">
         <p class="eyebrow"><span class="dot"></span> Warum OpenDialogue</p>
         <h2 class="h2" id="od-nutzen">KI, die dir gehört – nicht umgekehrt.</h2>
-        <p class="lead" style="margin-top:16px;">OpenDialogue ist der niedrigschwellige Einstieg in das LOG1K-Ökosystem. Im lokalen Betriebsmodus verarbeitet OpenDialogue deine KI-Anfragen auf deinem Rechner. Cloud-Dienste wie ChatGPT oder Claude verbindest du nur, wenn du sie ausdrücklich aktivierst – bewusst und pro Aufgabe.</p>
+        <p class="lead" style="margin-top:16px;">OpenDialogue läuft lokal auf deinem Rechner: Deine KI-Anfragen bleiben im lokalen Betrieb auf deinem Gerät. Cloud-Dienste wie ChatGPT oder Claude nutzt du nur, wenn du sie aktivierst, ganz bewusst und pro Aufgabe.</p>
       </div>
     </section>
 
@@ -176,12 +176,23 @@
           <div>
             <p class="eyebrow"><span class="dot"></span> Voraussetzungen</p>
             <h2 class="h2" id="od-sys" style="font-size:1.6rem;">Systemanforderungen</h2>
-            <ul class="checks" style="margin-top:16px;">
+            <p class="body-text" style="font-size:0.95rem;margin:14px 0 18px;">Die Anwendung selbst ist schlank. Wie viel Leistung du brauchst, hängt vor allem vom gewählten lokalen Sprachmodell ab.</p>
+
+            <p class="cat" style="margin-bottom:8px;">Die Anwendung</p>
+            <ul class="checks" style="margin-bottom:20px;">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Windows 10 oder 11 (64-Bit)</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Rund 150 MB Speicher für die Anwendung</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Für lokale Modelle: Ollama installiert, ausreichend Arbeitsspeicher und Festplattenplatz je nach Modellgröße (ein Modell mit mehreren Milliarden Parametern benötigt mehrere Gigabyte)</li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Für Cloud-Modelle: Internetverbindung und ein eigener API-Zugang</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Rund 150 MB Speicher für die Installation</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Für Cloud-Modelle genügen Internetverbindung und ein eigener API-Zugang. Die Sprachein- und -ausgabe läuft lokal und funktioniert auf gängiger Hardware.</li>
             </ul>
+
+            <p class="cat" style="margin-bottom:8px;">Lokale Sprachmodelle</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Lokale Modelle laufen über Ollama. Der Bedarf richtet sich nach Modellgröße und Quantisierung.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Zur Orientierung aus der App: ein 4B-Modell belegt rund 3 GB, ein 9B-Modell rund 7 GB Speicherplatz.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Dein Arbeitsspeicher sollte die Modellgröße übersteigen. Eine dedizierte Grafikkarte beschleunigt die Antworten, ist aber nicht zwingend.</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Kleinere, stärker quantisierte Modelle laufen schon auf schwächerer Hardware. Für größere Modelle brauchst du entsprechend mehr.</li>
+            </ul>
+            <p class="form-note" style="margin-top:14px;">Konkrete Mindest- und Empfehlungswerte für dein Wunschmodell nennen wir dir gern im Erstgespräch.</p>
           </div>
           <div>
             <p class="eyebrow"><span class="dot"></span> Loslegen</p>

@@ -20,6 +20,7 @@
 
     function setOpen(open) {
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
       menu.setAttribute('data-open', open ? 'true' : 'false');
       document.body.classList.toggle('nav-open', open);
     }
@@ -115,6 +116,18 @@
     compute();
   }
 
+  /* ---------- Contact: preselect interest from ?interest= ---------- */
+  function initContactInterest() {
+    var sel = document.getElementById('cf-interest');
+    if (!sel) return;
+    var interest = '';
+    try { interest = (new URLSearchParams(location.search).get('interest') || '').toLowerCase(); } catch (e) { return; }
+    if (['opendialogue', 'midas', 'solutions'].indexOf(interest) === -1) return; // only supported values
+    for (var i = 0; i < sel.options.length; i++) {
+      if (sel.options[i].getAttribute('data-key') === interest) { sel.selectedIndex = i; break; }
+    }
+  }
+
   /* ---------- Contact form ---------- */
   function initContactForm() {
     var form = document.getElementById('contactForm');
@@ -167,6 +180,7 @@
     initMobileNav();
     initDropdown();
     initCalc();
+    initContactInterest();
     initContactForm();
   });
 })();
