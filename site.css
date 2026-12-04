@@ -82,9 +82,11 @@ a { color: inherit; }
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
   font-family: inherit; font-size: 0.97rem; font-weight: 600; line-height: 1;
   padding: 14px 22px; border-radius: 11px; border: 1px solid transparent;
-  cursor: pointer; text-decoration: none; white-space: nowrap;
+  cursor: pointer; text-decoration: none;
   transition: background-color .2s ease, border-color .2s ease, transform .2s ease, color .2s ease;
 }
+/* keep the nav buttons on one line; let long body buttons wrap on small screens */
+.site-nav .btn { white-space: nowrap; }
 .btn svg { width: 18px; height: 18px; }
 .btn--primary { background: var(--violet); color: var(--violet-ink); }
 .btn--primary:hover { background: var(--violet-2); transform: translateY(-1px); }
