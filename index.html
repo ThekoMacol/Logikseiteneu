@@ -5,861 +5,526 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Google Tag Manager (consent-gated: loaded by consent.js only after opt-in) -->
   <script defer src="/consent.js?v=1"></script>
-  <title>log1k: Dein eigenes KI-Ökosystem – OpenDialogue &amp; MIDAS</title>
-  <meta name="description" content="OpenDialogue: deine KI lokal auf deinem Rechner, deine Daten bleiben bei dir. MIDAS: deine Geschäftszahlen von der Anzeige bis zur Rechnung an einem Ort. Läuft bei dir, nicht in fremden Clouds.">
+  <title>LOG1K – Independent Technology | Eigene Software &amp; individuelle Lösungen</title>
+  <meta name="description" content="LOG1K entwickelt eigene Software und individuelle technologische Lösungen für Unternehmen: OpenDialogue (lokaler KI-Assistent), MIDAS (Business Intelligence) und maßgeschneiderte Automatisierung. Deine Technologie. Deine Kontrolle. Deine Zeit.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://log1k.de">
+  <link rel="canonical" href="https://log1k.de/">
   <link rel="icon" type="image/webp" href="/assets/images/logo.webp">
-  <meta property="og:title" content="log1k: Dein eigenes KI-Ökosystem">
-  <meta property="og:description" content="Deine KI und deine Geschäftszahlen – lokal auf deinen Geräten. OpenDialogue läuft auf deinem Rechner, MIDAS führt deine Zahlen zusammen. Nichts verlässt dein Haus.">
+  <meta property="og:title" content="LOG1K – Independent Technology">
+  <meta property="og:description" content="Eigene Softwareprodukte und individuelle Lösungen: OpenDialogue, MIDAS und maßgeschneiderte Automatisierung. Deine Technologie. Deine Kontrolle. Deine Zeit.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://log1k.de">
+  <meta property="og:url" content="https://log1k.de/">
   <meta property="og:image" content="https://log1k.de/og-image.jpg">
   <meta property="og:image:width" content="2400">
   <meta property="og:image:height" content="1260">
   <meta property="og:image:type" content="image/jpeg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/tw.css?v=5">
-  <script>
-    // Minimal self-hosted icon renderer (replaces external Lucide CDN).
-    // Only the icons actually used on this page are included.
-    (function () {
-      var ICONS = {
-        'arrow-right': '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
-        'download': '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/>',
-        'trending-up': '<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>',
-        'file-check-2': '<path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m3 15 2 2 4-4"/>',
-        'shield-check': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
-        'star': '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
-        'check': '<path d="M20 6 9 17l-5-5"/>',
-        'chevron-down': '<path d="m6 9 6 6 6-6"/>',
-        'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
-        'target': '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
-        'users': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
-        'file-text': '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
-        'mic': '<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>',
-        'wrench': '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
-        'database': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/>',
-        'bot': '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
-        'zap': '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
-        'lock': '<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
-        'server': '<rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/>',
-        'sparkles': '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/>'
-      };
-      function render(root) {
-        (root || document).querySelectorAll('[data-lucide]').forEach(function (el) {
-          var name = el.getAttribute('data-lucide');
-          if (!ICONS[name]) return;
-          var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-          svg.setAttribute('viewBox', '0 0 24 24');
-          svg.setAttribute('fill', 'none');
-          svg.setAttribute('stroke', 'currentColor');
-          svg.setAttribute('stroke-width', '2');
-          svg.setAttribute('stroke-linecap', 'round');
-          svg.setAttribute('stroke-linejoin', 'round');
-          svg.setAttribute('aria-hidden', 'true');
-          if (el.getAttribute('class')) svg.setAttribute('class', el.getAttribute('class'));
-          svg.innerHTML = ICONS[name];
-          el.parentNode.replaceChild(svg, el);
-        });
-      }
-      window.lucide = { createIcons: function () { render(document); } };
-    })();
+  <link rel="stylesheet" href="/site.css?v=1">
+  <script defer src="/site.js?v=1"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LOG1K",
+    "alternateName": "log1k",
+    "url": "https://log1k.de/",
+    "logo": "https://log1k.de/assets/images/logo.webp",
+    "slogan": "Independent Technology.",
+    "founder": { "@type": "Person", "name": "Kornelius E. Thelen" },
+    "email": "kornelius.thelen@log1k.de",
+    "address": { "@type": "PostalAddress", "streetAddress": "Im Ölm 53a", "postalCode": "58119", "addressLocality": "Hagen", "addressCountry": "DE" }
+  }
   </script>
-  <style>
-    /* ---- Calm theme · muted violet accent (brand-consistent with OpenDialogue) ---- */
-    :root {
-      --bg:#0a0a0d;
-      --accent:#9b8ce0;       /* muted, calm violet */
-      --accent-2:#b0a4ee;     /* hover */
-      --accent-ink:#14101f;   /* dark text on the violet button */
-      --line:rgba(196,196,214,0.12);
-    }
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color:var(--bg);
-      /* one faint, calm ambient instead of several glows */
-      background-image: radial-gradient(60rem 48rem at 82% 4%, rgba(155,140,224,0.06), transparent 60%);
-      background-attachment: fixed;
-    }
-    .nav-blur {
-      backdrop-filter: blur(16px) saturate(130%);
-      -webkit-backdrop-filter: blur(16px) saturate(130%);
-      background: rgba(10, 10, 13, 0.72);
-    }
-
-    /* retheme Tailwind brand utilities (tw.css ships indigo) to the calm violet */
-    .text-brand { color: var(--accent); }
-    .bg-brand { background-color: var(--accent); }
-    .bg-brand\/10 { background-color: rgba(155,140,224,0.10); }
-    .bg-brand\/5 { background-color: rgba(155,140,224,0.05); }
-    .border-brand\/25 { border-color: rgba(155,140,224,0.28); }
-    .border-brand\/30 { border-color: rgba(155,140,224,0.32); }
-    .fill-brand { fill: var(--accent); }
-    .hover\:bg-brand-dark:hover { background-color: var(--accent-2); }
-
-    /* nav-link jumps land below the fixed header */
-    section[id] { scroll-margin-top: 5rem; }
-
-    /* soft gradient section dividers instead of hard full-width lines */
-    main > section.border-t {
-      border-top: 1px solid transparent;
-      border-image: linear-gradient(to right, transparent, rgba(196,196,214,0.12), transparent) 1;
-    }
-
-    /* big hero headline – full control via clamp */
-    .display {
-      font-size: clamp(2.5rem, 5.2vw, 4rem);
-      line-height: 1.07;
-      letter-spacing: -0.025em;
-      font-weight: 800;
-    }
-
-    /* feature cards: calm, subtle, no colored glow */
-    .gradient-card {
-      background: linear-gradient(160deg, rgba(155,140,224,0.05) 0%, rgba(18,18,24,0.35) 60%);
-      border: 1px solid var(--line);
-      transition: transform .28s ease, border-color .28s ease;
-    }
-    .gradient-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(155,140,224,0.35);
-    }
-
-    /* product pillar cards */
-    .pillar {
-      position: relative;
-      background: linear-gradient(160deg, rgba(155,140,224,0.06) 0%, rgba(18,18,24,0.40) 62%);
-      border: 1px solid var(--line);
-      overflow: hidden;
-    }
-    .pillar::before {
-      content: "";
-      position: absolute; inset: 0 0 auto 0; height: 2px;
-      background: linear-gradient(90deg, var(--accent), transparent);
-    }
-
-    /* accordion */
-    .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.32s ease; }
-    .accordion-content.open { max-height: 520px; }
-    .accordion-chevron { transition: transform 0.32s ease; }
-    .accordion-chevron.rotated { transform: rotate(180deg); }
-    .accordion-item { transition: border-color .2s ease; }
-    .accordion-item:hover { border-color: rgba(155,140,224,0.3); }
-
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px rgba(155,140,224,0.18);
-    }
-
-    /* primary button: calm, flat violet (no glow) */
-    .cta {
-      background: var(--accent);
-      color: var(--accent-ink);
-      transition: background-color .2s ease, transform .2s ease;
-    }
-    .cta:hover { background: var(--accent-2); transform: translateY(-1px); }
-
-    /* secondary (outline) button */
-    .btn-ghost { border:1px solid var(--line); transition: background-color .2s ease, border-color .2s ease; }
-    .btn-ghost:hover { background:rgba(255,255,255,0.03); border-color:rgba(196,196,214,0.24); }
-
-    /* small pill badge */
-    .badge-accent { background: var(--accent); color: var(--accent-ink); }
-
-    /* gradient text accents */
-    .hero-accent { background: linear-gradient(92deg, #c6bcf3, #9b8ce0 62%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .stat-num { background: linear-gradient(180deg,#ffffff,#d6cff2); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .stat-band { background: linear-gradient(135deg, rgba(155,140,224,0.09), rgba(155,140,224,0.02)); }
-
-    /* image frames: calm neutral depth, subtle violet edge */
-    .shot-frame { box-shadow: 0 40px 90px -34px rgba(0,0,0,0.78), 0 0 0 1px rgba(255,255,255,0.04); }
-    .hero-shot { position: relative; }
-    .hero-shot img {
-      width: 100%; height: auto; display: block;
-      border-radius: 1rem;
-      border: 1px solid rgba(155,140,224,0.16);
-      box-shadow: 0 50px 95px -42px rgba(0,0,0,0.82);
-    }
-    .hero-shot figcaption { margin-top: .9rem; }
-
-    /* scroll reveal */
-    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce){ .reveal { opacity: 1 !important; transform: none !important; transition: none; } }
-
-    .ts-card{max-width:680px;margin:0 auto;background:linear-gradient(160deg,rgba(155,140,224,0.05),rgba(14,14,18,0.6));border:1px solid #23232a;border-radius:18px;padding:34px;}
-    .ts-top{display:flex;align-items:center;gap:14px;margin-bottom:18px;}
-    .ts-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid #27272a;}
-    .ts-name{display:flex;align-items:center;gap:6px;font-weight:600;color:#fafafa;font-size:16px;}
-    .ts-verified{flex-shrink:0;}
-    .ts-role{color:#a1a1aa;font-size:13px;margin-top:2px;}
-    .ts-stars{margin-left:auto;color:#fbbf24;letter-spacing:2px;font-size:15px;}
-    .ts-quote{color:#d4d4d8;font-size:16px;line-height:1.78;margin:0;}
-
-    /* nav links (own styling: tw.css has no md:flex display utility) */
-    .nav-links { display: none; align-items: center; gap: 1.75rem; }
-    .nav-links a { color:#c6c6d0; font-size:.875rem; font-weight:500; transition: color .2s ease; }
-    .nav-links a:hover { color:#fff; }
-    @media (min-width: 768px) { .nav-links { display: flex; } }
-  </style>
 </head>
-<body class="bg-zinc-950 text-white antialiased">
+<body>
+  <a href="#main" class="skip-link">Zum Inhalt springen</a>
 
-  <!-- NAV -->
-  <header class="fixed top-0 left-0 right-0 z-50 nav-blur border-b border-slate-800/60">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2.5 hover:opacity-80 transition-opacity">
-        <img src="assets/images/logo.webp" alt="log1k" width="30" height="30" class="rounded-lg" style="display:block">
-        <span class="text-white font-bold text-xl tracking-tight">log1k</span>
+  <!-- ===================== NAV ===================== -->
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a href="/" class="brand" aria-label="LOG1K Startseite">
+        <img src="/assets/images/logo.webp" alt="" width="30" height="30">
+        <span>log1k</span>
       </a>
-      <nav class="nav-links">
-        <a href="#opendialogue">OpenDialogue</a>
-        <a href="#midas">MIDAS</a>
-        <a href="#onprem">Warum lokal</a>
-        <a href="#preise">Preise</a>
+
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <div class="nav-dd" data-open="false">
+          <button type="button" class="nav-dd__btn" aria-haspopup="true" aria-expanded="false">
+            Produkte
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dd__menu" role="menu">
+            <a class="nav-dd__item" href="#opendialogue" role="menuitem">
+              <span class="nav-dd__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span>
+              <span><span class="nav-dd__t">OpenDialogue</span><span class="nav-dd__d">Dein lokaler KI-Assistent · kostenlos</span></span>
+            </a>
+            <a class="nav-dd__item" href="#midas" role="menuitem">
+              <span class="nav-dd__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span>
+              <span><span class="nav-dd__t">MIDAS</span><span class="nav-dd__d">Business Intelligence · von der Anzeige bis zur Rechnung</span></span>
+            </a>
+          </div>
+        </div>
+        <a href="#solutions">Individuelle Lösungen</a>
+        <a href="#referenzen">Referenzen</a>
+        <a href="#about">Über LOG1K</a>
+        <a href="#kontakt">Kontakt</a>
       </nav>
-      <a href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe" class="cta text-sm font-semibold px-5 py-2.5 rounded-md">
-        OpenDialogue laden
-      </a>
+
+      <div class="nav-right">
+        <a class="nav-login" href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
+        <a class="btn btn--primary btn--sm" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          OpenDialogue laden
+        </a>
+        <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobmenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-  <!-- HERO -->
-  <section class="relative pt-36 pb-24 px-6 overflow-hidden">
-    <div class="relative max-w-6xl mx-auto grid md:grid-cols-2 gap-6 items-center">
-      <div>
-        <div class="inline-flex items-center gap-2 bg-brand/10 border border-brand/25 text-brand text-xs font-semibold px-4 py-1.5 rounded-full mb-8 tracking-wider uppercase">
-          <i data-lucide="lock" class="w-3.5 h-3.5"></i>
-          On-Prem KI &middot; Deine Daten bleiben bei dir
-        </div>
-        <h1 class="display text-balance mb-6">
-          Dein eigenes KI-Ökosystem.
-          <span class="block hero-accent mt-2">Nichts verlässt dein Haus.</span>
-        </h1>
-        <p class="text-slate-400 text-lg leading-relaxed max-w-[65ch] mb-9">
-          <strong class="text-slate-200 font-semibold">OpenDialogue</strong> ist deine lokale KI. <strong class="text-slate-200 font-semibold">MIDAS</strong> bündelt deine Zahlen von der Anzeige bis zur Rechnung. Beides läuft bei dir.
-        </p>
-        <div class="flex flex-col sm:flex-row items-center gap-4">
-          <a href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe" class="cta inline-flex items-center gap-2.5 font-semibold px-8 py-4 rounded-md text-base">
-            <i data-lucide="download" class="w-4 h-4"></i>
-            OpenDialogue kostenlos laden
-          </a>
-          <a href="#midas" class="btn-ghost inline-flex items-center gap-2.5 text-white font-semibold px-8 py-4 rounded-md text-base">
-            MIDAS ansehen
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </a>
-        </div>
-        <p class="text-slate-400 text-sm mt-4">Für Windows 10 &amp; 11 &middot; ca. 150 MB &middot; kostenlos &middot; kein Konto nötig</p>
-      </div>
-      <figure class="hero-shot">
-        <img src="assets/images/hero-terrarium.webp"
-             alt="Ein geschlossenes Glas-Terrarium mit einem vollständigen, lebendigen Mini-Ökosystem – Sinnbild für eine abgeschottete, bei dir laufende KI-Umgebung"
-             width="1672" height="941" loading="eager" decoding="async">
-        <figcaption class="text-center text-slate-400 text-sm">
-          Ein geschlossenes Ökosystem – deine Daten verlassen deinen Rechner nie.
-        </figcaption>
-      </figure>
+  <!-- mobile menu -->
+  <div class="mobmenu" id="mobmenu" data-open="false">
+    <p class="mobmenu__label">Produkte</p>
+    <a href="#opendialogue" class="sub">OpenDialogue</a>
+    <a href="#midas" class="sub">MIDAS</a>
+    <p class="mobmenu__label">Mehr</p>
+    <a href="#solutions">Individuelle Lösungen</a>
+    <a href="#referenzen">Referenzen</a>
+    <a href="#about">Über LOG1K</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
+    <div class="mobmenu__cta">
+      <a class="btn btn--primary btn--block" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe">OpenDialogue kostenlos laden</a>
+      <a class="btn btn--ghost btn--block" href="#kontakt">Kontakt aufnehmen</a>
     </div>
-  </section>
+  </div>
 
-  <!-- TRUST BLOCK -->
-  <section class="py-8 px-6 border-t border-slate-800/50">
-    <div class="max-w-3xl mx-auto">
-      <div class="bg-slate-900/40 border border-slate-800 rounded-xl px-8 py-6 flex flex-col md:flex-row items-start md:items-center gap-6">
-        <div class="flex items-center gap-1.5 shrink-0">
-          <i data-lucide="star" class="w-4 h-4 fill-brand text-brand"></i>
-          <i data-lucide="star" class="w-4 h-4 fill-brand text-brand"></i>
-          <i data-lucide="star" class="w-4 h-4 fill-brand text-brand"></i>
-          <i data-lucide="star" class="w-4 h-4 fill-brand text-brand"></i>
-          <i data-lucide="star" class="w-4 h-4 fill-brand text-brand"></i>
-          <span class="text-white font-semibold text-sm ml-2">Im echten Betrieb im Einsatz</span>
-        </div>
-        <div class="flex flex-wrap gap-x-6 gap-y-2">
-          <span class="text-slate-300 text-sm flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand shrink-0"></i>Lokale Modelle über Ollama</span>
-          <span class="text-slate-300 text-sm flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand shrink-0"></i>Daten in der EU</span>
-          <span class="text-slate-300 text-sm flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-brand shrink-0"></i>Quellcode einsehbar</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <main id="main">
 
-  <!-- PRODUKT-PFEILER -->
-  <section class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Zwei Teile, ein System</p>
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">Deine Zahlen und deine KI – unter einem Dach.</h2>
-        <p class="text-slate-400 text-lg leading-relaxed max-w-2xl mx-auto">
-          MIDAS hält deine Daten zusammen. OpenDialogue ist die KI, die damit arbeitet.
-        </p>
-      </div>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div class="pillar rounded-xl p-8">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="database" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-xl mb-3">MIDAS &middot; Deine Zahlen</h3>
-          <p class="text-slate-400 leading-relaxed text-sm mb-6">
-            Kampagnen, Leads, Angebote und Rechnungen an einer Stelle – von der Anzeige bis zur bezahlten Rechnung.
-          </p>
-          <a href="#midas" class="text-brand text-sm font-semibold inline-flex items-center gap-1.5 hover:underline">MIDAS ansehen <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-        </div>
-        <div class="pillar rounded-xl p-8">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="bot" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-xl mb-3">OpenDialogue &middot; Deine KI</h3>
-          <p class="text-slate-400 leading-relaxed text-sm mb-6">
-            Ein KI-Agent auf deinem Rechner. Per Text und Sprache steuerbar – und liest auf Wunsch deine MIDAS-Zahlen.
-          </p>
-          <a href="#opendialogue" class="text-brand text-sm font-semibold inline-flex items-center gap-1.5 hover:underline">OpenDialogue entdecken <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-        </div>
-      </div>
-      <p class="text-slate-300 font-medium text-base mt-10 flex items-center justify-center gap-2">
-        <i data-lucide="sparkles" class="w-4 h-4 text-brand shrink-0"></i>
-        <span>OpenDialogue spricht direkt mit MIDAS – frag deine Zahlen in normaler Sprache.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- OPENDIALOGUE -->
-  <section id="opendialogue" class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Kostenlos &middot; Dein KI-Agent</p>
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">OpenDialogue: ein Safespace für deinen Agenten.</h2>
-        <p class="text-slate-400 text-lg leading-relaxed max-w-2xl mx-auto">
-          Ein geschlossenes Ökosystem auf deinem Rechner. Lokale Modelle über Ollama, optional ChatGPT und Claude. Per Text und Sprache steuerbar.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-6 mb-12 max-w-4xl mx-auto">
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="shield-check" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Lokal und on-prem</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Modelle laufen lokal über Ollama. Deine Daten bleiben auf dem Gerät.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="mic" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Per Sprache steuerbar</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Diktieren statt tippen, Antworten werden vorgelesen – Spracherkennung lokal.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="zap" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Erledigt Aufgaben</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            E-Mail, Telegram, GitHub, Web-Suche, Termine, EAN-Scan. Der Agent arbeitet, statt nur zu antworten.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="database" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Mit MIDAS verbunden</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Frag deine Geschäftszahlen in normaler Sprache – direkt aus MIDAS gelesen.
-          </p>
-        </div>
-      </div>
-
-      <div class="text-center">
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe" class="cta inline-flex items-center gap-2.5 font-semibold px-8 py-4 rounded-md text-base">
-            <i data-lucide="download" class="w-4 h-4"></i>
-            Kostenlos herunterladen
-          </a>
-          <a href="#kontakt" class="btn-ghost inline-flex items-center gap-2.5 text-white font-semibold px-8 py-4 rounded-md text-base">
-            Einrichtung für deine Firma
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
-          </a>
-        </div>
-        <p class="text-slate-400 text-sm mt-4">Für Windows 10 und 11 &middot; etwa 150 MB &middot; kostenlos &middot; <a href="https://download.log1k.de/" class="text-brand hover:underline">Hinweise, Prüfsumme, Quellcode</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- MIDAS -->
-  <section id="midas" class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Plattform</p>
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">MIDAS: von der Anzeige bis zur Rechnung</h2>
-        <p class="text-slate-400 text-lg leading-relaxed max-w-2xl mx-auto">
-          Kampagnen, Leads, Kunden, Angebote und Rechnungen an einer Stelle. Du siehst, was ein Kunde wirklich kostet.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6 mb-14">
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="trending-up" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Kampagnen-Auswertung</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            CAC und Rohertrag je Kampagne. Du siehst, welcher Kanal trägt und welcher nur kostet.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="users" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Leads &amp; Kunden</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Leads und vollständige Kundenakten an einem Ort – ohne zweites CRM.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="file-text" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Angebote</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Angebote direkt aus den Kundendaten als PDF – kein separates Tool.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="file-check-2" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Rechnungen</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Rechnungen als PDF, direkt aus dem gewonnenen Deal statt per Abtippen.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="target" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Richtige Zuordnung</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Kosten und Ertrag auf das Lead-Datum zugeordnet. So stimmt der CAC wirklich.
-          </p>
-        </div>
-        <div class="gradient-card rounded-xl p-8 transition-colors duration-300">
-          <div class="w-11 h-11 bg-brand/10 rounded-lg flex items-center justify-center mb-6">
-            <i data-lucide="shield-check" class="w-5 h-5 text-brand"></i>
-          </div>
-          <h3 class="text-white font-bold text-lg mb-3">Daten in der EU</h3>
-          <p class="text-slate-400 leading-relaxed text-sm">
-            Datenbank in Irland, Server in Deutschland. Team-Zugriff je Rolle.
-          </p>
-        </div>
-      </div>
-
-      <!-- DASHBOARD-SCREENSHOT: Datei unter assets/images/midas-dashboard.png ablegen.
-           Solange die Datei fehlt, blendet onerror das Bild aus und zeigt den Platzhalter (#midas-ph). -->
-      <figure class="max-w-5xl mx-auto">
-        <img src="assets/images/midas-dashboard.png"
-             alt="MIDAS Dashboard: Rohertrag nach Werbekosten, CAC und Kampagnenleistung je Kanal an einer zentralen Stelle"
-             width="1752" height="1073"
-             class="shot-frame w-full h-auto block rounded-xl border border-slate-800"
-             loading="lazy" decoding="async"
-             onerror="this.style.display='none';var p=document.getElementById('midas-ph');if(p){p.style.display='flex';}">
-        <div id="midas-ph" class="rounded-xl border border-slate-800 bg-slate-900/40 flex-col items-center justify-center text-center px-6" style="display:none;aspect-ratio:16/9;">
-          <div class="w-12 h-12 bg-brand/10 rounded-lg flex items-center justify-center mb-4">
-            <i data-lucide="trending-up" class="w-6 h-6 text-brand"></i>
-          </div>
-          <p class="text-slate-300 font-semibold">MIDAS Dashboard</p>
-          <p class="text-slate-400 text-sm mt-1">Bildschirmfoto folgt</p>
-        </div>
-        <figcaption class="text-center text-slate-400 text-sm mt-4">Live unter <a href="https://midas.log1k.de" class="text-brand hover:underline">midas.log1k.de</a></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- WARUM LOKAL / ON-PREM -->
-  <section id="onprem" class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Warum lokal</p>
-        <h2 class="text-3xl md:text-4xl font-bold mb-4">Deine Daten gehören dir. Punkt.</h2>
-        <p class="text-slate-400 text-lg leading-relaxed max-w-2xl mx-auto">
-          Die meisten KI-Tools schicken alles in fremde Clouds. Bei uns bleibt dein Geschäft in deinem Glas.
-        </p>
-      </div>
-      <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-7 flex items-start gap-4">
-          <div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center shrink-0">
-            <i data-lucide="lock" class="w-5 h-5 text-brand"></i>
-          </div>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
           <div>
-            <h3 class="text-white font-bold text-base mb-1.5">Nichts verlässt dein Gerät</h3>
-            <p class="text-slate-400 leading-relaxed text-sm">Lokale Modelle über Ollama. Prompts, Dokumente und Zahlen bleiben auf deinem Rechner.</p>
-          </div>
-        </div>
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-7 flex items-start gap-4">
-          <div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center shrink-0">
-            <i data-lucide="server" class="w-5 h-5 text-brand"></i>
-          </div>
-          <div>
-            <h3 class="text-white font-bold text-base mb-1.5">Kein Cloud-Zwang</h3>
-            <p class="text-slate-400 leading-relaxed text-sm">ChatGPT oder Claude nutzt du nur, wenn du willst – pro Aufgabe, nicht als Standard.</p>
-          </div>
-        </div>
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-7 flex items-start gap-4">
-          <div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center shrink-0">
-            <i data-lucide="shield-check" class="w-5 h-5 text-brand"></i>
-          </div>
-          <div>
-            <h3 class="text-white font-bold text-base mb-1.5">EU &amp; DSGVO</h3>
-            <p class="text-slate-400 leading-relaxed text-sm">MIDAS-Daten liegen in der EU. AV-Vertrag nach Art. 28 DSGVO auf Wunsch.</p>
-          </div>
-        </div>
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-7 flex items-start gap-4">
-          <div class="w-10 h-10 bg-brand/10 rounded-lg flex items-center justify-center shrink-0">
-            <i data-lucide="file-check-2" class="w-5 h-5 text-brand"></i>
-          </div>
-          <div>
-            <h3 class="text-white font-bold text-base mb-1.5">Nachvollziehbar</h3>
-            <p class="text-slate-400 leading-relaxed text-sm">Quellcode und Prüfsumme einsehbar. Keine Blackbox.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIAL -->
-  <section class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-4xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Kundenstimmen</p>
-        <h2 class="text-3xl md:text-4xl font-bold">Was Kunden sagen</h2>
-      </div>
-      <div class="ts-card">
-        <div class="ts-top">
-          <img class="ts-avatar" src="assets/images/julius-stephan.jpg" alt="Julius Stephan">
-          <div>
-            <div class="ts-name">
-              Julius Stephan
-              <svg class="ts-verified" viewBox="0 0 24 24" width="16" height="16"><path fill="#9b8ce0" d="M12 1l2.4 2.4 3.3-.5.5 3.3L21 9.6l-1.5 3 1.5 3-2.3 2.4-.5 3.3-3.3-.5L12 23l-2.4-2.2-3.3.5-.5-3.3L3 15.6l1.5-3L3 9.6l2.3-2.4.5-3.3 3.3.5z"/><path fill="#fff" d="M10.6 14.6l-2-2-1.1 1.1 3.1 3.1 5.3-5.3-1.1-1.1z"/></svg>
+            <p class="eyebrow"><span class="dot"></span> Independent Technology</p>
+            <h1 class="display">Deine Technologie.<br>Deine Kontrolle.</h1>
+            <p class="lead" style="margin-top:22px;max-width:52ch;">
+              Wir entwickeln intelligente Software, die dir Arbeit abnimmt, deine Daten sinnvoll verbindet und dir Zeit für die wirklich wichtigen Dinge zurückgibt.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn--primary" href="#loesungen">
+                Produkte entdecken
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#solutions">Individuelle Lösungen</a>
             </div>
-            <div class="ts-role">Verifizierte Empfehlung &middot; LinkedIn</div>
+            <p class="hero__claim">Intelligence. Automation. Independence.</p>
           </div>
-          <div class="ts-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <figure class="hero__art" style="margin:0;">
+            <img src="/assets/images/hero-terrarium.webp" width="1672" height="941" loading="eager" decoding="async"
+                 alt="Ein geschlossenes Glas-Biotop mit einem vollständigen, lebendigen Mini-Ökosystem – Sinnbild für ein eigenständiges, kontrollierbares technologisches Ökosystem.">
+            <figcaption class="hero__cap">Ein eigenständiges Ökosystem – von dir kontrolliert.</figcaption>
+          </figure>
         </div>
-        <p class="ts-quote">
-          &bdquo;Kornelius hat für uns ein maßgeschneidertes CEO-Dashboard entwickelt, das unsere Daten aus
-          Meta Ads, Funnelspot und Lexware nahtlos an einem zentralen Ort zusammenführt. Wichtige
-          Kennzahlen wie der CAC und die gesamte Kampagnen-Performance sind für uns jetzt mit nur einem
-          einzigen Blick sichtbar. Die Zusammenarbeit lief über die gesamte Umsetzungsphase absolut
-          reibungslos. Kornelius überzeugt durch eine transparente, proaktive Kommunikation, ein
-          beeindruckendes Tempo und 100-prozentige Verlässlichkeit. Man merkt einfach von Tag eins an,
-          dass hier ein absoluter Experte am Werk ist.&ldquo;
-        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- METRICS -->
-  <section class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Ergebnisse</p>
-        <h2 class="text-3xl md:text-4xl font-bold">Gebaut für Zahlen, nicht für Versprechen.</h2>
-      </div>
-      <div class="stat-band border border-slate-800 rounded-2xl grid md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-slate-800">
-        <div class="px-10 py-10 text-center">
-          <p class="stat-num text-5xl font-extrabold mb-1 tracking-tight">3 &rarr; 1</p>
-          <p class="text-brand font-semibold text-sm mb-2">Datenquellen</p>
-          <p class="text-slate-400 text-sm">Meta Ads, Funnelspot und Lexware in einem zentralen Echtzeit-Dashboard vereint.</p>
-        </div>
-        <div class="px-10 py-10 text-center">
-          <p class="stat-num text-5xl font-extrabold mb-1 tracking-tight">&lt; 60 Sek.</p>
-          <p class="text-brand font-semibold text-sm mb-2">Lead-Transferzeit</p>
-          <p class="text-slate-400 text-sm">Von der Lead-Anfrage bis zur Übergabe ins CRM.</p>
-        </div>
-        <div class="px-10 py-10 text-center">
-          <p class="stat-num text-5xl font-extrabold mb-1 tracking-tight">99,9 %</p>
-          <p class="text-brand font-semibold text-sm mb-2">Verfügbarkeit</p>
-          <p class="text-slate-400 text-sm">Durch Monitoring und automatische Fehlerbehandlung, rund um die Uhr.</p>
+    <!-- ===================== PHILOSOPHIE ===================== -->
+    <section class="section" aria-labelledby="phil-h">
+      <div class="wrap" style="max-width:820px;">
+        <p class="eyebrow"><span class="dot"></span> Haltung</p>
+        <h2 class="h2" id="phil-h">Technologie sollte uns unabhängiger machen. Nicht abhängiger.</h2>
+        <div class="body-text" style="margin-top:22px;font-size:1.08rem;">
+          <p style="margin:0 0 18px;">Wir verbringen zu viel Zeit damit, Informationen zu suchen, Daten zu übertragen, Programme zu bedienen und Aufgaben zu erledigen, die längst automatisiert werden könnten. Gleichzeitig geben wir immer mehr Kontrolle über unsere Daten und unsere digitalen Werkzeuge ab.</p>
+          <p style="margin:0 0 18px;">Mit LOG1K verfolgen wir einen anderen Ansatz. Wir entwickeln Software, die Menschen Arbeit abnimmt, Informationen miteinander verbindet und ihnen mehr Kontrolle über ihre Technologie gibt.</p>
+          <p style="margin:0;">Denn am Ende geht es nicht um künstliche Intelligenz oder Automatisierung. <span class="accent">Es geht um deine Zeit.</span></p>
         </div>
       </div>
-      <p class="text-center text-slate-400 text-sm mt-6">Kennzahlen aus realem Kundenprojekt (CEO-Dashboard, 2026).</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- PRICING -->
-  <section id="preise" class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Preise</p>
-        <h2 class="text-3xl md:text-4xl font-bold">Starte kostenlos. Wachse, wenn du willst.</h2>
-      </div>
-      <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-        <!-- OpenDialogue: gratis -->
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-8 flex flex-col">
-          <div class="mb-6 md:min-h-[7rem]">
-            <h3 class="text-white font-bold text-xl mb-1">OpenDialogue</h3>
-            <p class="text-slate-400 text-sm">Dein KI-Agent &middot; lokal auf deinem Rechner</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-slate-800">
-            <p class="text-white"><span class="text-3xl font-extrabold tracking-tight">Kostenlos</span></p>
-            <p class="text-slate-400 text-xs mt-2">Download, kein Konto nötig.</p>
-          </div>
-          <ul class="space-y-3 mb-8 flex-1">
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Lokale Modelle über Ollama</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Steuerung per Text und Sprache</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>E-Mail, Telegram, GitHub, Web-Suche</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Optional ChatGPT &amp; Claude</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Quellcode &amp; Prüfsumme einsehbar</li>
-          </ul>
-          <a href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-3.5 rounded-md transition-colors duration-200 text-sm">
-            Herunterladen
-          </a>
+    <!-- ===================== DREI LÖSUNGSBEREICHE ===================== -->
+    <section class="section" id="loesungen" aria-labelledby="loes-h">
+      <div class="wrap">
+        <div style="max-width:640px;margin-bottom:40px;">
+          <p class="eyebrow"><span class="dot"></span> Was wir bauen</p>
+          <h2 class="h2" id="loes-h">Drei Wege, mehr aus deiner Technologie zu machen.</h2>
+          <p class="lead" style="margin-top:16px;">Ein eigenes Produkt zum Einstieg, eine Plattform für deine Zahlen und individuelle Entwicklung für alles, was dein Unternehmen wirklich braucht.</p>
         </div>
-        <!-- MIDAS: hervorgehoben -->
-        <div class="relative bg-brand/5 border border-brand/30 rounded-xl p-8 flex flex-col">
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
-            <span class="badge-accent text-xs font-bold px-4 py-1.5 rounded-full whitespace-nowrap shadow-lg">
-              Das Umsatzprodukt
-            </span>
-          </div>
-          <div class="mb-6 md:min-h-[7rem]">
-            <h3 class="text-white font-bold text-xl mb-1">MIDAS</h3>
-            <p class="text-slate-400 text-sm">Plattform &middot; Marketing- &amp; Umsatzkennzahlen</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-slate-800">
-            <p class="text-white"><span class="text-3xl font-extrabold tracking-tight">690 &euro;</span> <span class="text-slate-400 text-sm">/ Monat</span></p>
-            <p class="text-slate-400 text-xs mt-2">zzgl. einmalige Einrichtung: 6.900 &euro;</p>
-          </div>
-          <ul class="space-y-3 mb-8 flex-1">
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Einrichtung &amp; Anbindung deiner Datenquellen</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Kundengewinnungskosten &amp; Rohertrag je Kampagne</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Leads, Kunden, Angebote &amp; Rechnungen an einem Ort</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Anbindung an OpenDialogue</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Daten in der EU &middot; 12 Monate Mindestlaufzeit</li>
-          </ul>
-          <a href="#kontakt" class="cta block text-center font-semibold px-6 py-3.5 rounded-md text-sm">
-            Gespräch vereinbaren
+        <div class="grid-3">
+          <a href="#opendialogue" class="card card--hover" style="padding:28px;text-decoration:none;display:block;">
+            <span class="ico-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span>
+            <span class="cat" style="margin-top:18px;">Personal AI</span>
+            <h3 class="h3">OpenDialogue</h3>
+            <p class="body-text" style="font-size:0.95rem;margin:10px 0 0;">Ein KI-Assistent, der lokal auf deinem Rechner läuft. Externe Dienste verbindest du bei Bedarf selbst. Kostenlos zum Einstieg.</p>
+            <span class="link" style="display:inline-flex;gap:6px;align-items:center;margin-top:16px;font-size:0.9rem;">Mehr erfahren <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
           </a>
-        </div>
-        <!-- Done-for-you: Agentur-Service -->
-        <div class="bg-slate-900/30 border border-slate-800 rounded-xl p-8 flex flex-col">
-          <div class="mb-6 md:min-h-[7rem]">
-            <h3 class="text-white font-bold text-xl mb-1">Wir bauen's für dich</h3>
-            <p class="text-slate-400 text-sm">Setup &amp; laufende Betreuung</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-slate-800">
-            <p class="text-white"><span class="text-3xl font-extrabold tracking-tight">ab 6.900 &euro;</span> <span class="text-slate-400 text-sm">einmalig</span></p>
-            <p class="text-slate-400 text-xs mt-2">Betreuung optional ab 1.900 &euro; / Monat.</p>
-          </div>
-          <ul class="space-y-3 mb-8 flex-1">
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Analyse deiner bestehenden Prozesse</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Aufbau aller Kern-Workflows (n8n)</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Testing, Dokumentation &amp; Support</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Laufende Betreuung &amp; neue Integrationen</li>
-            <li class="flex items-start gap-3 text-sm text-slate-300"><i data-lucide="check" class="w-4 h-4 text-brand mt-0.5 shrink-0"></i>Priorisierter Support &amp; Monitoring</li>
-          </ul>
-          <a href="#kontakt" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-3.5 rounded-md transition-colors duration-200 text-sm">
-            Prozessanalyse anfragen
+          <a href="#midas" class="card card--hover" style="padding:28px;text-decoration:none;display:block;">
+            <span class="ico-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span>
+            <span class="cat" style="margin-top:18px;">Business Intelligence</span>
+            <h3 class="h3">MIDAS</h3>
+            <p class="body-text" style="font-size:0.95rem;margin:10px 0 0;">Verbindet Marketing, Vertrieb und Rechnungen und macht sichtbar, was wirklich zusammenhängt. Von der Anzeige bis zur Rechnung.</p>
+            <span class="link" style="display:inline-flex;gap:6px;align-items:center;margin-top:16px;font-size:0.9rem;">Mehr erfahren <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </a>
+          <a href="#solutions" class="card card--hover" style="padding:28px;text-decoration:none;display:block;">
+            <span class="ico-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+            <span class="cat" style="margin-top:18px;">Engineering &amp; Automation</span>
+            <h3 class="h3">Individuelle Lösungen</h3>
+            <p class="body-text" style="font-size:0.95rem;margin:10px 0 0;">Maßgeschneiderte Software, Prozessautomatisierung und private KI-Systeme – entwickelt für deine konkreten Abläufe.</p>
+            <span class="link" style="display:inline-flex;gap:6px;align-items:center;margin-top:16px;font-size:0.9rem;">Mehr erfahren <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
           </a>
         </div>
       </div>
-      <p class="text-center text-slate-400 text-xs mt-8">Alle Preise ohne Umsatzsteuer (Kleinunternehmer nach &sect; 19 UStG). Die einmalige Einrichtung (6.900 &euro;) ist Grundlage von MIDAS und jedem Setup.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ -->
-  <section class="py-20 px-6 border-t border-slate-800/50">
-    <div class="max-w-3xl mx-auto">
-      <div class="text-center mb-14">
-        <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Häufige Fragen</p>
-        <h2 class="text-3xl md:text-4xl font-bold">Die Fragen, die immer kommen.</h2>
-      </div>
-      <div class="space-y-3" id="faqAccordion">
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Bleiben meine Daten bei OpenDialogue wirklich lokal?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">Ja. Die Modelle laufen über Ollama lokal auf deinem Rechner, auch die Spracherkennung. Deine Prompts und Dokumente verlassen das Gerät nicht. Cloud-Modelle wie ChatGPT oder Claude werden nur dann angesprochen, wenn du es für eine Aufgabe ausdrücklich aktivierst.</p>
+    <!-- ===================== OPENDIALOGUE ===================== -->
+    <section class="section" id="opendialogue" aria-labelledby="od-h">
+      <div class="wrap">
+        <div class="split">
+          <div class="split__media">
+            <img class="framed" src="/assets/images/opendialogue-dark.png" width="1907" height="1015" loading="lazy" decoding="async"
+                 alt="OpenDialogue-App: Chat mit einem lokalen KI-Assistenten, Projekt- und Verlaufsliste in der Seitenleiste, Modellauswahl am unteren Rand.">
           </div>
-        </div>
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Brauche ich für OpenDialogue auch MIDAS?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">Nein. OpenDialogue funktioniert eigenständig als lokaler KI-Agent. Zusammen mit MIDAS kannst du zusätzlich deine Geschäftszahlen in normaler Sprache abfragen – der Agent meldet sich an MIDAS an und liest die Kennzahlen. Beides wächst zusammen, muss es aber nicht.</p>
-          </div>
-        </div>
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Wie sicher sind meine MIDAS-Daten?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">Die Datenbank steht in Irland, die Server bei einem deutschen Anbieter. Die Mandantentrennung erfolgt auf Datenbankebene, sodass deine Daten von denen anderer Kunden getrennt sind. Einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO stellen wir dir zur Verfügung.</p>
-          </div>
-        </div>
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Was passiert, wenn eine API ausfällt?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">Jeder Workflow hat eine eingebaute Fehlerbehandlung. Fällt eine Schnittstelle aus, hält das System die betroffenen Daten zurück, meldet die Störung sofort und nimmt den Vorgang wieder auf, sobald sie behoben ist. Nichts geht verloren, nichts läuft still im Hintergrund weiter.</p>
-          </div>
-        </div>
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Warum nicht einfach Zapier nutzen?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">Für einen einfachen Schritt reicht Zapier. Ein Beispiel, an dem es aufhört: Ein Lead soll nur dann eine Rechnung auslösen, wenn der Deal in Funnelspot auf &bdquo;gewonnen&ldquo; steht, der Betrag über einer Schwelle liegt und der Kunde noch keine offene Rechnung hat, und wenn Lexware kurz nicht antwortet, muss der Vorgang warten und es später erneut versuchen, statt die Rechnung zu verlieren. Diese mehrstufige Bedingung samt Fehlerbehandlung und Wiederholung bildet ein Standardwerkzeug nicht mehr ab; genau dafür bauen wir die Logik in n8n.</p>
-          </div>
-        </div>
-        <div class="accordion-item border border-slate-800 rounded-xl overflow-hidden">
-          <button class="accordion-trigger w-full flex items-center justify-between px-6 py-5 text-left hover:bg-slate-900/40 transition-colors">
-            <span class="font-semibold text-white pr-4 text-sm leading-snug">Wie viel Zeit muss ich intern investieren?</span>
-            <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-slate-400 shrink-0"></i>
-          </button>
-          <div class="accordion-content">
-            <p class="px-6 pb-6 text-slate-400 leading-relaxed text-sm">In der Regel reichen ein Discovery-Call und punktuelles Feedback während der Implementierung. Die technische Umsetzung übernehmen wir.</p>
+          <div>
+            <span class="cat">Personal AI · kostenlos</span>
+            <h2 class="h2" id="od-h">Dein KI-Assistent auf deinem Rechner.</h2>
+            <p class="body-text" style="margin:16px 0 20px;">OpenDialogue ist der niedrigschwellige Einstieg in das LOG1K-Ökosystem. Im lokalen Betriebsmodus verarbeitet OpenDialogue deine KI-Anfragen auf deinem Rechner. Externe Dienste wie ChatGPT oder Claude kannst du bei Bedarf selbst verbinden.</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Lokale Sprachmodelle über Ollama – ohne externes Konto nutzbar</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Steuerbar per Text und Sprache, mit persönlichen Assistenten und Werkzeugen</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Optionale externe Integrationen – du entscheidest, was verbunden wird</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn--primary" href="https://download.log1k.de/opendialogue/OpenDialogue-Setup.exe">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                Kostenlos herunterladen
+              </a>
+              <a class="btn btn--ghost" href="#kontakt">Einrichtung für dein Team</a>
+            </div>
+            <p class="form-note" style="margin-top:14px;">Für Windows 10 und 11 · ca. 150 MB · kein Konto nötig</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- KONTAKT / AUDIT FORM -->
-  <section class="py-20 px-6 border-t border-slate-800/50" id="kontakt">
-    <div class="max-w-2xl mx-auto">
-      <div class="bg-slate-900/50 border border-slate-800 rounded-2xl p-10">
-        <div class="text-center mb-8">
-          <p class="text-brand text-xs font-semibold tracking-widest uppercase mb-3">Kontakt</p>
-          <h2 class="text-3xl font-bold mb-3">Setup für deine Firma? Lass uns reden.</h2>
-          <p class="text-slate-400 text-sm">Kostenlose 15-Minuten-Analyse – ob OpenDialogue, MIDAS oder eine komplette Automatisierung zu dir passt.</p>
+    <!-- ===================== MIDAS ===================== -->
+    <section class="section" id="midas" aria-labelledby="midas-h">
+      <div class="wrap">
+        <div class="split split--rev">
+          <div class="split__media">
+            <img class="framed" src="/assets/images/midas-dashboard.png" width="1752" height="1073" loading="lazy" decoding="async"
+                 alt="MIDAS-Dashboard: Rohertrag nach Werbekosten, Kundengewinnungskosten, Umsatz und Werbeausgaben als Kennzahlen, darunter ein Verlaufsdiagramm und eine Tabelle der Kampagnenleistung je Kanal.">
+          </div>
+          <div>
+            <span class="cat">Business Intelligence</span>
+            <h2 class="h2" id="midas-h">Von der Anzeige bis zur Rechnung.</h2>
+            <p class="body-text" style="margin:16px 0 20px;">MIDAS verbindet deine Marketing-, Vertriebs- und Finanzdaten an einer Stelle und macht geschäftliche Zusammenhänge sichtbar. Ein eigenständiges Softwareprodukt – kein Nebenprodukt einer Dienstleistung. MIDAS beantwortet die Fragen, die über Gewinn entscheiden:</p>
+            <ul class="checks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Welche Kampagne bringt tatsächlich Kunden?</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Was kostet mich ein gewonnener Kunde? <span class="muted">(Kundengewinnungskosten, kurz CAC)</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Welche Angebote werden zu Aufträgen – und welche Ausgaben zu Umsatz?</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn--primary" href="#kontakt">MIDAS-Demo anfragen</a>
+              <a class="btn btn--ghost" href="https://midas.log1k.de" rel="noopener">Kundenlogin</a>
+            </div>
+            <p class="form-note" style="margin-top:14px;">Ab 690 € / Monat zzgl. einmaliger Einrichtung · Daten gehostet in der EU</p>
+          </div>
         </div>
-        <form id="auditForm" class="space-y-4">
-          <div>
-            <label class="block text-sm font-medium text-slate-300 mb-1.5">Name</label>
-            <input type="text" name="name" placeholder="Max Mustermann" required
-              class="w-full bg-slate-800/60 border border-slate-700 rounded-md px-4 py-3 text-white placeholder-slate-500 text-sm transition-all">
+      </div>
+    </section>
+
+    <!-- ===================== CUSTOM SOLUTIONS ===================== -->
+    <section class="section" id="solutions" aria-labelledby="sol-h">
+      <div class="wrap">
+        <div style="max-width:680px;margin-bottom:40px;">
+          <p class="eyebrow"><span class="dot"></span> Engineering &amp; Automation</p>
+          <h2 class="h2" id="sol-h">Individuelle Lösungen für dein Unternehmen.</h2>
+          <p class="lead" style="margin-top:16px;">Nicht jedes Problem passt in ein fertiges Produkt. Für alles andere entwickeln wir Software, die genau zu deinen Abläufen passt – als Entwicklungspartner, nicht als Verkäufer vorgefertigter Pakete.</p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:48px;">
+          <div class="card--plain" style="padding:24px;">
+            <h3 class="h3" style="font-size:1.05rem;">Prozesse automatisieren</h3>
+            <p class="body-text" style="font-size:0.93rem;margin-top:8px;">Wiederkehrende Handgriffe – Daten übertragen, Dokumente erstellen, Systeme abgleichen – übernimmt die Software, zuverlässig und nachvollziehbar.</p>
+          </div>
+          <div class="card--plain" style="padding:24px;">
+            <h3 class="h3" style="font-size:1.05rem;">Systeme verbinden</h3>
+            <p class="body-text" style="font-size:0.93rem;margin-top:8px;">Deine Werkzeuge sprechen miteinander, statt dass jemand Informationen von Hand zwischen ihnen hin- und herträgt.</p>
+          </div>
+          <div class="card--plain" style="padding:24px;">
+            <h3 class="h3" style="font-size:1.05rem;">Private KI-Systeme</h3>
+            <p class="body-text" style="font-size:0.93rem;margin-top:8px;">Lokale Sprachmodelle, Wissensdatenbanken (RAG) und intelligente Agenten für dein Unternehmen – auf Wunsch mit laufender Betreuung.</p>
+          </div>
+        </div>
+
+        <h3 class="h3" style="margin-bottom:20px;">So arbeiten wir zusammen</h3>
+        <div class="steps">
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Prozesse verstehen</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Wir schauen uns deine Abläufe an und wo Zeit verloren geht.</p></div>
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Potenziale finden</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Gemeinsam klären wir, was sich wirklich lohnt zu lösen.</p></div>
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Lösung konzipieren</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Du bekommst einen klaren Plan, bevor etwas gebaut wird.</p></div>
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Entwickeln &amp; integrieren</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Wir setzen um und binden die Lösung in deine Systeme ein.</p></div>
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Testen &amp; übergeben</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Sauber getestet, dokumentiert und an dein Team übergeben.</p></div>
+          <div class="step"><h3 class="h3" style="font-size:1rem;">Bei Bedarf betreuen</h3><p class="body-text" style="font-size:0.9rem;margin-top:8px;">Auf Wunsch kümmern wir uns langfristig um Betrieb und Wartung.</p></div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#kontakt">Projekt besprechen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DATEN-TRANSPARENZ ===================== -->
+    <section class="section" id="daten" aria-labelledby="daten-h">
+      <div class="wrap">
+        <div style="max-width:680px;margin-bottom:34px;">
+          <p class="eyebrow"><span class="dot"></span> Transparenz</p>
+          <h2 class="h2" id="daten-h">Wo werden deine Daten verarbeitet?</h2>
+          <p class="lead" style="margin-top:16px;">Ehrlich statt pauschal: Je nach Produkt liegt die Verarbeitung an unterschiedlichen Orten. Hier siehst du, wo – damit du selbst entscheiden kannst.</p>
+        </div>
+        <div class="modes">
+          <div class="mode">
+            <p class="where">OpenDialogue</p>
+            <h4>Lokal auf deinem Rechner</h4>
+            <p>Im lokalen Betriebsmodus werden deine KI-Anfragen auf deinem Gerät verarbeitet. Optionale Cloud-Modelle (z.&nbsp;B. ChatGPT, Claude) verbindest du nur, wenn du sie ausdrücklich aktivierst.</p>
+          </div>
+          <div class="mode">
+            <p class="where">MIDAS</p>
+            <h4>Gehostet in der EU</h4>
+            <p>MIDAS ist ein betreutes Produkt mit eigener Datenbank und eigenen Servern. Die Datenbank liegt in Irland, die Server bei einem deutschen Anbieter. Einen Auftragsverarbeitungsvertrag nach Art.&nbsp;28 DSGVO stellen wir bereit.</p>
+          </div>
+          <div class="mode">
+            <p class="where">Individuelle Lösungen</p>
+            <h4>Individuell vereinbart</h4>
+            <p>Wo deine Daten verarbeitet werden, legen wir gemeinsam fest – von vollständig lokal bis zu einer von dir gewählten Infrastruktur. Transparent und schriftlich.</p>
+          </div>
+          <div class="mode">
+            <p class="where">Diese Website</p>
+            <h4>Statisch &amp; einwilligungsbasiert</h4>
+            <p>Gehostet bei Cloudflare Pages. Analyse-Dienste (Google Tag Manager) werden ausschließlich nach deiner Einwilligung geladen. Details in der <a class="link" href="/datenschutz">Datenschutzerklärung</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REFERENZEN / FALLSTUDIE ===================== -->
+    <section class="section" id="referenzen" aria-labelledby="ref-h">
+      <div class="wrap">
+        <div style="max-width:640px;margin-bottom:40px;">
+          <p class="eyebrow"><span class="dot"></span> Referenz</p>
+          <h2 class="h2" id="ref-h">Aus drei Datenquellen wird ein klarer Blick.</h2>
+          <p class="lead" style="margin-top:16px;">Ein reales Kundenprojekt: ein CEO-Dashboard, das Marketing-, Vertriebs- und Finanzdaten zusammenführt – die Grundlage, aus der MIDAS entstanden ist.</p>
+        </div>
+        <div class="case">
+          <ul class="case__list">
+            <li><span class="k">Ausgangssituation</span><span class="v">Die wichtigen Zahlen lagen in drei getrennten Systemen: Meta Ads, dem CRM Funnelspot und der Buchhaltung Lexware. Der Zusammenhang zwischen Werbeausgaben und tatsächlichem Umsatz war nur mit manuellem Zusammensuchen sichtbar.</span></li>
+            <li><span class="k">Herausforderung</span><span class="v">Es fehlte ein zentraler Blick auf die Kundengewinnungskosten (CAC) und die Leistung einzelner Kampagnen – über Plattformgrenzen hinweg.</span></li>
+            <li><span class="k">Entwickelte Lösung</span><span class="v">Ein maßgeschneidertes CEO-Dashboard, das die drei Quellen an einem Ort zusammenführt und die relevanten Kennzahlen auf einen Blick darstellt.</span></li>
+            <li><span class="k">Verbundene Systeme</span><span class="v">Meta Ads · Funnelspot (CRM) · Lexware (Buchhaltung)</span></li>
+            <li><span class="k">Ergebnis</span><span class="v">Kennzahlen wie der CAC und die gesamte Kampagnen-Performance sind heute mit einem einzigen Blick sichtbar, statt aus mehreren Systemen zusammengetragen zu werden.</span></li>
+          </ul>
+          <figure class="quote" style="margin:0;">
+            <div class="quote__top">
+              <img src="/assets/images/julius-stephan.jpg" alt="Julius Stephan">
+              <div>
+                <div class="quote__name">Julius Stephan
+                  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#9b8ce0" d="M12 1l2.4 2.4 3.3-.5.5 3.3L21 9.6l-1.5 3 1.5 3-2.3 2.4-.5 3.3-3.3-.5L12 23l-2.4-2.2-3.3.5-.5-3.3L3 15.6l1.5-3L3 9.6l2.3-2.4.5-3.3 3.3.5z"/><path fill="#fff" d="M10.6 14.6l-2-2-1.1 1.1 3.1 3.1 5.3-5.3-1.1-1.1z"/></svg>
+                </div>
+                <div class="quote__role">Verifizierte Empfehlung · LinkedIn</div>
+              </div>
+            </div>
+            <blockquote style="margin:0;">
+              <p>„Kornelius hat für uns ein maßgeschneidertes CEO-Dashboard entwickelt, das unsere Daten aus Meta Ads, Funnelspot und Lexware nahtlos an einem zentralen Ort zusammenführt. Wichtige Kennzahlen wie der CAC und die gesamte Kampagnen-Performance sind für uns jetzt mit nur einem einzigen Blick sichtbar. Die Zusammenarbeit lief über die gesamte Umsetzungsphase absolut reibungslos – transparente, proaktive Kommunikation, beeindruckendes Tempo und 100-prozentige Verlässlichkeit."</p>
+            </blockquote>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ROI-RECHNER ===================== -->
+    <section class="section" id="roi" aria-labelledby="roi-h">
+      <div class="wrap">
+        <div style="max-width:680px;margin-bottom:34px;">
+          <p class="eyebrow"><span class="dot"></span> Modellrechnung</p>
+          <h2 class="h2" id="roi-h">Was ist deine Zeit wert?</h2>
+          <p class="lead" style="margin-top:16px;">Schätze ab, wie viel Arbeitszeit sich durch Automatisierung freisetzen ließe – und welchen Gegenwert das hätte. Alles rechnet lokal in deinem Browser, es werden keine Daten erhoben.</p>
+        </div>
+        <div class="calc">
+          <div class="calc__inputs">
+            <div class="calc__row">
+              <label for="roi-emp">Betroffene Mitarbeiter <b id="roi-emp-v">5</b></label>
+              <input type="range" id="roi-emp" min="1" max="100" step="1" value="5">
+            </div>
+            <div class="calc__row">
+              <label for="roi-hrs">Manueller Aufwand pro Mitarbeiter / Woche <b id="roi-hrs-v">8 h</b></label>
+              <input type="range" id="roi-hrs" min="1" max="40" step="1" value="8">
+            </div>
+            <div class="calc__row">
+              <label for="roi-cost">Personalkosten pro Stunde <b id="roi-cost-v">45 €</b></label>
+              <input type="range" id="roi-cost" min="20" max="120" step="1" value="45">
+            </div>
+            <div class="calc__row">
+              <label for="roi-share">Automatisierbarer Anteil <b id="roi-share-v">50 %</b></label>
+              <input type="range" id="roi-share" min="10" max="90" step="5" value="50">
+            </div>
+            <div class="calc__row">
+              <label for="roi-weeks">Effektive Arbeitswochen pro Jahr <b id="roi-weeks-v">46</b></label>
+              <input type="range" id="roi-weeks" min="40" max="48" step="1" value="46">
+            </div>
+            <hr class="hr" style="margin:20px 0;">
+            <p class="form-note" style="margin-bottom:12px;">Optional für eine modellhafte Amortisation:</p>
+            <div class="grid-2" style="gap:14px;">
+              <div class="field" style="margin:0;">
+                <label for="roi-project">Projektkosten einmalig (€)</label>
+                <input class="input" type="number" id="roi-project" min="0" step="100" placeholder="z. B. 6900" inputmode="numeric">
+              </div>
+              <div class="field" style="margin:0;">
+                <label for="roi-monthly">Betriebskosten / Monat (€)</label>
+                <input class="input" type="number" id="roi-monthly" min="0" step="10" placeholder="z. B. 0" inputmode="numeric">
+              </div>
+            </div>
+          </div>
+
+          <div class="calc__out" aria-live="polite">
+            <div class="calc__stat">
+              <div class="k">Freigesetzte Stunden pro Jahr</div>
+              <div class="calc__big"><span id="roi-hours">0</span><span class="u">Std</span></div>
+            </div>
+            <div class="calc__stat">
+              <div class="k">Gegenwert der freigesetzten Arbeitszeit</div>
+              <div class="calc__big"><span id="roi-value">0 €</span><span class="u">/ Jahr</span></div>
+            </div>
+            <div class="calc__stat">
+              <div class="k">Entspricht</div>
+              <div class="calc__big"><span id="roi-days">0</span><span class="u">Arbeitstagen</span></div>
+            </div>
+            <div class="calc__stat">
+              <div class="k">Zeitpotenzial pro Monat</div>
+              <div class="calc__big"><span id="roi-month">0</span><span class="u">Std</span></div>
+            </div>
+            <div class="calc__stat" id="roi-amort-wrap" style="display:none;">
+              <div class="k">Modellhafte Amortisation</div>
+              <div class="calc__big"><span id="roi-amort">—</span><span class="u">Monate</span></div>
+            </div>
+            <p class="calc__disc">Modellrechnung auf Basis deiner Eingaben. Freigesetzte Arbeitszeit entspricht nicht automatisch einer tatsächlichen finanziellen Einsparung – sie lässt sich für andere Aufgaben nutzen. Keine Gewähr.</p>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="#kontakt">Potenzial gemeinsam prüfen</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GRÜNDER ===================== -->
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <div class="founder">
+          <!-- Gründerfoto: Datei unter assets/images/founder.jpg ablegen. Fehlt das Bild, bleibt der Platzhalter sichtbar. -->
+          <div class="founder__photo">
+            <img src="/assets/images/founder.jpg" alt="Kornelius E. Thelen, Gründer von LOG1K"
+                 onerror="this.style.display='none';this.parentNode.insertAdjacentText('beforeend','Gründerfoto folgt');">
           </div>
           <div>
-            <label class="block text-sm font-medium text-slate-300 mb-1.5">E-Mail</label>
-            <input type="email" name="email" placeholder="max@unternehmen.de" required
-              class="w-full bg-slate-800/60 border border-slate-700 rounded-md px-4 py-3 text-white placeholder-slate-500 text-sm transition-all">
+            <p class="eyebrow"><span class="dot"></span> Über LOG1K</p>
+            <h2 class="h2" id="about-h">Aus der Praxis. Für die Praxis.</h2>
+            <div class="body-text" style="margin-top:18px;">
+              <p style="margin:0 0 16px;">Ich habe rund 20 Jahre im Einzelhandel gearbeitet, mehrere Jahre in leitenden Positionen Verantwortung übernommen und täglich erlebt, wie viel Zeit durch ineffiziente Prozesse und schlecht vernetzte Systeme verloren geht.</p>
+              <p style="margin:0 0 16px;">Irgendwann habe ich angefangen, eigene Lösungen dafür zu entwickeln. Aus dieser Idee entstand LOG1K.</p>
+              <p style="margin:0 0 16px;">Heute entwickle ich Software, die konkrete Probleme löst – von lokalen KI-Assistenten über intelligente Geschäftsdashboards bis hin zur individuellen Prozessautomatisierung.</p>
+              <p style="margin:0;">Mein Anspruch ist einfach: <span class="accent">Technologie muss einen echten Mehrwert bieten.</span></p>
+            </div>
+            <p style="margin-top:20px;color:var(--ink);font-weight:600;">Kornelius E. Thelen <span class="muted" style="font-weight:400;">· Gründer, LOG1K</span></p>
           </div>
-          <div>
-            <label class="block text-sm font-medium text-slate-300 mb-1.5">Worum geht's?</label>
-            <textarea name="message" rows="3"
-              placeholder="Ich will OpenDialogue in meiner Firma einrichten, meine Zahlen in MIDAS zusammenführen oder Prozesse automatisieren."
-              class="w-full bg-slate-800/60 border border-slate-700 rounded-md px-4 py-3 text-white placeholder-slate-500 text-sm transition-all resize-none"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KONTAKT ===================== -->
+    <section class="section" id="kontakt" aria-labelledby="kontakt-h">
+      <div class="wrap" style="max-width:640px;">
+        <div style="margin-bottom:28px;">
+          <p class="eyebrow"><span class="dot"></span> Kontakt</p>
+          <h2 class="h2" id="kontakt-h">Lass uns reden.</h2>
+          <p class="lead" style="margin-top:16px;">Ob kostenloser Download, MIDAS-Demo oder ein individuelles Projekt – schreib uns, worum es geht. Wir melden uns innerhalb von 24 Stunden.</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <div style="position:absolute;left:-9999px;" aria-hidden="true">
+            <label for="website">Bitte leer lassen</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
           </div>
-          <button type="submit" id="auditSubmit"
-            class="cta w-full font-semibold py-4 rounded-md flex items-center justify-center gap-2">
-            Kostenloses Gespräch anfragen
-            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="field">
+            <label for="cf-interest">Worum geht's?</label>
+            <select class="select" id="cf-interest" name="interest">
+              <option value="Allgemeine Anfrage">Allgemeine Anfrage</option>
+              <option value="OpenDialogue">OpenDialogue einrichten</option>
+              <option value="MIDAS-Demo">MIDAS kennenlernen / Demo</option>
+              <option value="Individuelles Projekt">Individuelles Projekt</option>
+            </select>
+          </div>
+          <div class="grid-2" style="gap:16px;">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input class="input" type="text" id="cf-name" name="name" autocomplete="name" required placeholder="Max Mustermann">
+            </div>
+            <div class="field">
+              <label for="cf-firma">Firma <span class="muted">(optional)</span></label>
+              <input class="input" type="text" id="cf-firma" name="firma" autocomplete="organization" placeholder="Muster GmbH">
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-email">E-Mail</label>
+            <input class="input" type="email" id="cf-email" name="email" autocomplete="email" required placeholder="max@unternehmen.de">
+          </div>
+          <div class="field">
+            <label for="cf-message">Nachricht</label>
+            <textarea class="textarea" id="cf-message" name="message" required placeholder="Erzähl kurz, worum es geht."></textarea>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">
+            Nachricht senden
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </button>
-          <p id="auditMsg" class="text-sm text-center hidden"></p>
-          <p class="text-slate-400 text-xs text-center">Kein Spam. Kein Verkaufsdruck. Nur klare Handlungsempfehlungen.</p>
+          <p class="form-msg" role="status" aria-live="polite"></p>
+          <p class="form-note" style="margin-top:12px;">Mit dem Absenden stimmst du der Verarbeitung deiner Angaben zur Bearbeitung deiner Anfrage zu. Mehr dazu in der <a class="link" href="/datenschutz">Datenschutzerklärung</a>. Kein Spam, kein Verkaufsdruck.</p>
         </form>
       </div>
-    </div>
-  </section>
+    </section>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer class="border-t border-slate-800 px-6 py-8">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div>
-        <p class="text-white font-semibold">Kornelius E. Thelen</p>
-        <p class="text-slate-400 text-sm">log1k.de &middot; Deine KI und deine Zahlen – lokal bei dir</p>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="brand"><img src="/assets/images/logo.webp" alt="" width="30" height="30"><span>log1k</span></a>
+          <p style="margin:0;max-width:34ch;color:var(--ink-3);font-size:0.9rem;line-height:1.6;">Independent Technology. Eigene Software und individuelle Lösungen für Unternehmen.</p>
+          <p style="margin:14px 0 0;font-family:'JetBrains Mono',monospace;font-size:0.78rem;letter-spacing:.08em;color:var(--violet);">Deine Technologie. Deine Kontrolle. Deine Zeit.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Produkte</h4>
+          <a href="#opendialogue">OpenDialogue</a>
+          <a href="#midas">MIDAS</a>
+          <a href="#solutions">Individuelle Lösungen</a>
+          <a href="https://midas.log1k.de" rel="noopener">MIDAS Login</a>
+        </div>
+        <div class="footer-col">
+          <h4>Unternehmen</h4>
+          <a href="#referenzen">Referenzen</a>
+          <a href="#about">Über LOG1K</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
       </div>
-      <div class="flex items-center gap-6">
-        <a href="/impressum" class="text-slate-400 hover:text-slate-300 text-sm transition-colors">Impressum</a>
-        <a href="/datenschutz" class="text-slate-400 hover:text-slate-300 text-sm transition-colors">Datenschutz</a>
-        <a href="#" onclick="openCookieSettings();return false;" class="text-slate-400 hover:text-slate-300 text-sm transition-colors">Cookie-Einstellungen</a>
+      <div class="footer-bottom">
+        <p>© 2026 Kornelius E. Thelen · log1k.de</p>
+        <nav aria-label="Rechtliches">
+          <a href="/impressum">Impressum</a>
+          <a href="/datenschutz">Datenschutz</a>
+          <a href="#" onclick="if(window.openCookieSettings){openCookieSettings();}return false;">Cookie-Einstellungen</a>
+        </nav>
       </div>
     </div>
   </footer>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      lucide.createIcons();
-
-      document.querySelectorAll('.accordion-trigger').forEach(function (trigger) {
-        trigger.addEventListener('click', function () {
-          var item = this.closest('.accordion-item');
-          var content = item.querySelector('.accordion-content');
-          var chevron = this.querySelector('.accordion-chevron');
-          var isOpen = content.classList.contains('open');
-          document.querySelectorAll('.accordion-content').forEach(function (c) { c.classList.remove('open'); });
-          document.querySelectorAll('.accordion-chevron').forEach(function (c) { c.classList.remove('rotated'); });
-          if (!isOpen) { content.classList.add('open'); chevron.classList.add('rotated'); }
-        });
-      });
-
-      // Scroll reveal: fade each section in as it enters the viewport
-      (function () {
-        var els = document.querySelectorAll('main > section');
-        els.forEach(function (el) { el.classList.add('reveal'); });
-        if (!('IntersectionObserver' in window)) {
-          els.forEach(function (el) { el.classList.add('in'); });
-          return;
-        }
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-          });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
-        els.forEach(function (el) { io.observe(el); });
-      })();
-
-      document.getElementById('auditForm').addEventListener('submit', async function (e) {
-        e.preventDefault();
-        var btn = document.getElementById('auditSubmit');
-        var msg = document.getElementById('auditMsg');
-        var data = new FormData(this);
-        btn.disabled = true;
-        btn.textContent = 'Wird gesendet...';
-        try {
-          var res = await fetch('/api/contact', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              name: data.get('name'),
-              email: data.get('email'),
-              message: 'Anfrage über log1k.de\n\nWorum geht es: ' + data.get('message'),
-              subject: 'Kontaktanfrage log1k.de'
-            })
-          });
-          if (res.ok) {
-            msg.textContent = 'Danke. Wir melden uns innerhalb von 24 Stunden.';
-            msg.className = 'text-sm text-center text-green-400';
-            this.reset();
-          } else { throw new Error(); }
-        } catch (_) {
-          msg.textContent = 'Fehler beim Senden. Bitte versuch es erneut.';
-          msg.className = 'text-sm text-center text-red-400';
-        } finally {
-          msg.classList.remove('hidden');
-          btn.disabled = false;
-          btn.textContent = 'Kostenloses Gespräch anfragen';
-          lucide.createIcons();
-        }
-      });
-    });
-  </script>
 
 </body>
 </html>
