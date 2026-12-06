@@ -181,6 +181,8 @@ body.nav-open { overflow: hidden; }
 .ico-chip svg { width: 20px; height: 20px; color: var(--violet); }
 
 .framed { border-radius: var(--radius); border: 1px solid rgba(155, 140, 224, 0.16); box-shadow: 0 44px 90px -40px rgba(0, 0, 0, 0.82); display: block; width: 100%; height: auto; }
+/* equal-height product previews: same box ratio, crop evenly from the top */
+.preview-shot { aspect-ratio: 1879 / 882; height: auto; object-fit: cover; object-position: top center; }
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); padding: 56px 0 40px; margin-top: 20px; }
